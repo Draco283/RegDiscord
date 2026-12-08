@@ -1,0 +1,5 @@
+.gradle/
+build/
+bot/node_modules/
+bot/.env
+*.log

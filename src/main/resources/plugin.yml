@@ -1,0 +1,6 @@
+name: RegDiscord
+version: 2.0.0
+main: ru.example.regdiscord.Main
+api-version: '1.21'
+description: Вход через Paper Dialog API с привязкой Discord через внешний бот
+author: RegDiscord
